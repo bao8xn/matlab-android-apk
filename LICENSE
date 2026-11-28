@@ -1,0 +1,17 @@
+Copyright (c) 2026 BAO8XN. All Rights Reserved.
+
+This software ("noll") is provided free of charge for personal and educational use.
+The source code is closed-source and proprietary.
+
+Permissions:
+- You may download, install, and use the official binary releases on your personal Android devices.
+
+Restrictions:
+- You may not decompile, reverse-engineer, modify, redistribute, repackage, or sell this application or any part of it without explicit prior written permission from the author.
+
+Disclaimer:
+- This software is provided "AS IS", without warranty of any kind, express or implied.
+
+Third-Party Notices:
+- This project interfaces with or bundles third-party open-source components including GNU Octave, gnuplot, OpenBLAS, and Box64, each governed by its own respective license.
+- MATLAB and Simulink are registered trademarks of The MathWorks, Inc. This project is an independent third-party tool and is not affiliated with or endorsed by The MathWorks, Inc.
