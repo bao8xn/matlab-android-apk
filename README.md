@@ -11,12 +11,12 @@
 | Component | Version / Size | Download Link |
 | :--- | :--- | :--- |
 | **noll Android APK** *(includes built-in GNU Octave)* | `v1.0.0` (~63 MB) | **[Download Signed APK (GitHub Releases)](https://github.com/BAO8XN/matlab-android-apk/releases/latest)** |
-| **MATLAB Engine Bundle** *(Optional — for 6 GB+ RAM)* | `R2018a` (~4.0 GB) | **[Download via Google Drive](https://drive.google.com/file/d/1gdws1YSDBT6HpDCSgAzwzVOQKU1WdP3d/view?usp=drivesdk)** |
+| **MATLAB Engine Bundle** *(Optional — for 6 GB+ RAM)* | `R2018a` (~4.0 GB) | **[Download via MediaFire](https://www.mediafire.com/file/g8lah4cos7tccvs/noll_engine_bundle.tar.zst/file)** |
 
 > [!TIP]
 > **Quick Setup:**
 > 1. Install the APK—**GNU Octave** is already built in and works immediately offline.
-> 2. *(Optional)* To enable the full **MATLAB** engine, download `noll_engine_bundle.tar.zst` from the Google Drive link above, open **noll → Engine tab → Import .tar.zst Bundle**, and select the file *(requires ~9–10 GB free storage)*.
+> 2. *(Optional)* To enable the full **MATLAB** engine, download `noll_engine_bundle.tar.zst` from the MediaFire link above, open **noll → Engine tab → Import .tar.zst Bundle**, and select the file *(requires ~9–10 GB free storage)*.
 > 3. **Best Practice:** Before running your code, open the **Engine** tab, select **Auto** mode, and start the engine first for the smoothest execution and 2D/3D plot rendering.
 
 ---
